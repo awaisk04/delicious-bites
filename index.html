@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Delicious Bites</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h1>Delicious Bites</h1>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#recipes">Menu</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h2>Order Your Favorite Food</h2>
+    <p>Fast delivery • Fresh taste • Best quality</p>
+</section>
+
+<section id="recipes" class="recipes">
+    <h2>Popular Items</h2>
+
+    <div class="recipe-grid">
+
+        <!-- Existing items -->
+        <div class="recipe-card"
+            data-title="Margherita Pizza"
+            data-description="Classic Italian pizza with mozzarella & basil."
+            data-price="850"
+            data-ingredients="Dough, Tomato Sauce, Mozzarella, Basil">
+
+            <img src="Margherita Pizza.jpg">
+            <h3>Margherita Pizza</h3>
+            <p>Rs. 850</p>
+            <button class="order-btn">Order Now</button>
+        </div>
+
+        <div class="recipe-card"
+            data-title="Cheeseburger"
+            data-description="Juicy beef burger with cheese & veggies."
+            data-price="550"
+            data-ingredients="Beef Patty, Cheese, Bun, Lettuce">
+
+            <img src="Cheeseburger.jpg">
+            <h3>Cheeseburger</h3>
+            <p>Rs. 550</p>
+            <button class="order-btn">Order Now</button>
+        </div>
+
+        <div class="recipe-card"
+            data-title="BBQ Chicken"
+            data-description="Smoky grilled BBQ chicken."
+            data-price="1200"
+            data-ingredients="Chicken, BBQ Sauce, Spices">
+
+            <img src="BBQ Chicken.jpg">
+            <h3>BBQ Chicken</h3>
+            <p>Rs. 1200</p>
+            <button class="order-btn">Order Now</button>
+        </div>
+
+        <!-- NEW ITEMS -->
+        <div class="recipe-card"
+            data-title="Vegetable Stir Fry"
+            data-description="Fresh vegetables sautéed with soy sauce and spices."
+            data-price="650"
+            data-ingredients="Broccoli, Carrot, Bell Pepper, Soy Sauce, Garlic">
+
+            <img src="Vegetable Stir Fry.jpg">
+            <h3>Vegetable Stir Fry</h3>
+            <p>Rs. 650</p>
+            <button class="order-btn">Order Now</button>
+        </div>
+
+        <div class="recipe-card"
+            data-title="Pasta Alfredo"
+            data-description="Creamy Alfredo pasta with parmesan cheese."
+            data-price="700"
+            data-ingredients="Pasta, Cream, Parmesan, Garlic, Butter">
+
+            <img src="Pasta Alfredo.jpg">
+            <h3>Pasta Alfredo</h3>
+            <p>Rs. 700</p>
+            <button class="order-btn">Order Now</button>
+        </div>
+
+        <div class="recipe-card"
+            data-title="Fresh Fruit Smoothie"
+            data-description="Blend of fresh fruits for a healthy treat."
+            data-price="350"
+            data-ingredients="Banana, Strawberry, Mango, Yogurt, Honey">
+
+            <img src="Fresh Fruit Smoothie.jpg">
+            <h3>Fresh Fruit Smoothie</h3>
+            <p>Rs. 350</p>
+            <button class="order-btn">Order Now</button>
+        </div>
+
+    </div>
+</section>
+<section id="specials" class="section">
+    <h2>Chef's Specials</h2>
+    <p>Try our exclusive dishes crafted by our head chef!</p>
+</section>
+
+<section id="about" class="section">
+    <h2>About Us</h2>
+    <p><strong>🍕 Fresh & Quality Ingredients </strong>– Every dish is made with love using the finest ingredients.<br>
+
+<strong>⚡ Fast Delivery</strong> – Enjoy your favorite meals delivered hot and on time.<br>
+
+<strong>⭐ Top-Rated Recipes</strong> – Loved by hundreds of food enthusiasts for taste and consistency.<br>
+<br> We’re here to satisfy your cravings and make every meal a delightful experience!</p>
+</section>
+
+<section id="contact" class="section">
+    <h2>Contact</h2>
+    <p>📍 Food Street, Rawalpindi</p>
+    <p>📞 0300-1234567</p>
+</section>
+
+<footer>
+    <p>© 2026 Delicious Bites</p>
+</footer>
+
+<!-- FOOD DETAIL MODAL -->
+<div class="modal" id="detailModal">
+    <div class="modal-content">
+        <span class="close" id="closeDetail">&times;</span>
+        <h2 id="detailTitle"></h2>
+        <p id="detailDesc"></p>
+        <h4>Ingredients</h4>
+        <ul id="detailIngredients"></ul>
+    </div>
+</div>
+
+<!-- ORDER MODAL -->
+<div class="modal" id="orderModal">
+    <div class="modal-content">
+        <span class="close" id="closeOrder">&times;</span>
+        <h2 id="orderFood"></h2>
+        <p id="orderPrice"></p>
+
+        <label>Name</label>
+        <input type="text" id="custName">
+
+        <label>Phone</label>
+        <input type="text" id="custPhone">
+
+        <label>Address</label>
+        <textarea id="custAddress"></textarea>
+
+        <label>Quantity</label>
+        <input type="number" id="quantity" value="1" min="1">
+
+        <button id="confirmOrder">Confirm Order</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
